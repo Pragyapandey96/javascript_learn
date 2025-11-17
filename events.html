@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Amazing images</h2>
+<div>
+    <ul id="images">
+        <li><img width ="200px" id="photoshop" src="img1.jpeg" alt="photoshop"></li>
+        <li><img width ="200px" id="color" src="img2.jpeg" alt="color"></li>
+</div>
+</body>
+<script>
+        //type,timestamp,defaultPrevented
+    //target, toElement,srcElement,currentTarget,
+    //clintX,ctrlkey,shiftkey,keyCode
+
+    //document.getElementById('photoshop').onclick = function(){
+       // alert("click again")
+    //}
+
+     document.getElementById('color').addEventListener('click', function(e){
+        console.log("clicked inside the ul");
+    }) 
+    document.getElementById('color').addEventListener('click', function(e){
+         e.stopPropagation()
+        console.log("color clicked");
+    })
+
+</script>
+</html>  
+<!-- javascript is a sequential language -->
+ <!-- {javascript synchronous(one code execute after other executed),single threaded}-Behaviour of default javascript
+ execute one line of code at a time;
+ each operation waits for the last one to complete before executing
+
+ Blocking Code                               Non Blocking Code
+ block the flow of program                     Does not block execution
+ read file sync                                read file asycn 
+ 
+ -->
